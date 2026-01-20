@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">College Chat App</string>
+    <string name="title_college_chat">College Chat</string>
+    <string name="server_ip_hint">Enter Server IP</string>
+    <string name="nickname_hint">Your Nickname</string>
+    <string name="connect">Connect</string>
+    <string name="label_searching_server">Searching for server…</string>
+    <string name="server_found">Server Found!</string>
+    <string name="detected_ip">Detected IP: %s</string>
+    <string name="button_copy_ip">Copy IP</string>
+    <string name="hint_type_message">Type a message</string>
+    <string name="button_send">Send</string>
+    <string name="hint_ip_address">IP Address</string>
+    <string name="hint_nickname">Your Nickname</string>
+    <string name="button_connect">Connect</string>
+    <string name="app_logo">College Chat App Logo</string>
+</resources>

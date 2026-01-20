@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "college-chat-app-8987a",
+  "private_key_id": "d2051023174afcceed53d714f74f4ff3c80f4371",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvAIBADANBgkqhkiG9w0BAQEFAASCBKYwggSiAgEAAoIBAQCck4Kd/epTNRyk\nlZyb8OsdTv0UlgRPpjKj1/I54C1Dqj5XxzWT7kuONfplY9vNfH09fhz8fjus4skP\n/2ljUPYKNDj9fh7FHwNZCIK/eNUjaYWcTVmHpU9YVsrOut2gtX6mgjlOu1an73t8\nwdD+QQeHQXu06qK7/3evNu/NSDmPa8BZFmfIz2VBnCx/JeSZvLJbHqccIt3I5tW/\nz/HHnYtFDGVS6jHqB1qV+Xr+RuGaebDG301jb25rIKZBkDNZBiG5OMVsFLpEjEII\nPtiS9GvctJ+TuC6UG/EYbGGH/xUiDvnv5rSr6F+dTjLvHkFwCfGKzfSpDBEALFok\nWZF8PPoDAgMBAAECggEABM9y9CbIDXqSaVZOsFHIqg1Ywf2mjexI2hCBtqDgncq7\n3nU8wFFas1rALpMMYKkiJM+YGYQExWSa71iWKPyo3rRAObV820A6xCJPs+JrbV/a\n/GvkmUpZ98umSijnEVPN23b+8UKDr5l0n4knoAEklV4IfWq2yWM2SolEX4B3LZPP\nEZhVFTHuLHR1ahuoMoQcvpOuhB7D9BxgZYws/ypd/9HsJOCeyY7UNTQXCubSfQyv\n5zDGAn6pdoyRxJTWecM/OPDpgrmERrRHmYxRfPuY0xHEY4xqITyVTgBZoVnwyfMt\nN+U6p3r8n5Ihr5ToBsu0HLjLV6DiyD+oOz3lIpy6VQKBgQDR4HjFmydMoB0E+5yS\nf7W5WGjf8NMksuvYTAmlwUNEPZwK76okqbajCKbFsGgkAyF1WpqXgoxifVUh1hIk\nIsFMnCiCYJLu5aIBv18di/b8A+xQa0WINa8Vm+PhSlKMjmRvWknWFalW4ByVIMjK\nl7Zx/xdGf1ZnnjbD3XUJliDwXwKBgQC+/GGaKz060FVLFcQzix4+1QKuWIbh3ECX\n0kXkDWJY4/VI2IaWn18vs23TrASHll97MZfvm1Zfldb4kMeFeG21I0j4jcxrqCX1\nV13FIHWPLPValzZ4XpA8odf1fH31hEgazjH3n/48XrRjKiFIUEWZpDA5R2ldPS8G\nkF30N8WI3QKBgBhcXMhbDQG46AVnCzJ5/mboGyw7MNbmqbduhAQoXZ1zJUSjsvUU\nee2MmIcDxeLANkb/4EfL0G2yLIqD5ZEqM5On4I/Zk9SE9PwM8YZlc6Km9ewTt3tq\n98qjUJ0a2mAUOxYtvbpKw2AhHVA2APh7CaNLv7DgIPBgDe1ILEiTk3kzAoGANJJU\na5Orbx0Z3WlIcMfCs5j+++7ycgmm3iPLiVMF12IoirzPj3afRQonGTUoqgoCjm7A\nW/xucjFU02dHBL55tHraA1FFC/1lNXuvHCwrMBY4E4+8NrYRDh+eyrxSD9sx3e8U\nYg1wdj27efCG6Njvz7MacyntHvVQlIX41tjjTyECgYBcuhWNFu9AgSNUkeK7jGy2\nbmXZYQi+QB0rK0NTkRzc9IgSN6F5fM3GWlTvU+zJqPO6+ZqPaI4lyjcE3HfQiUZs\noRulM3H3Ab9oGpOSoQ7HN+FC5Yoaf0fZUo5e58dNhFZkdOEuDadjTuswgclL3Yp0\nrgzXJ//2sRGV+5I2HLmScQ==\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@college-chat-app-8987a.iam.gserviceaccount.com",
+  "client_id": "112126258135280966749",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40college-chat-app-8987a.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

@@ -1,0 +1,5 @@
+com.example.collegechatapp.test.app-core-1.6.1-0 C:\Users\ASUS\.gradle\caches\8.13\transforms\be430f7ec72c8516c6961bf0a192ac02\transformed\core-1.6.1\res
+com.example.collegechatapp.test.app-androidTest-1 C:\Users\ASUS\Downloads\New folder (2)\CollegeChatApp v2.3.21\app\build\generated\res\resValues\androidTest\debug
+com.example.collegechatapp.test.app-mergeDebugAndroidTestResources-2 C:\Users\ASUS\Downloads\New folder (2)\CollegeChatApp v2.3.21\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.collegechatapp.test.app-mergeDebugAndroidTestResources-3 C:\Users\ASUS\Downloads\New folder (2)\CollegeChatApp v2.3.21\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.collegechatapp.test.app-debugAndroidTest-4 C:\Users\ASUS\Downloads\New folder (2)\CollegeChatApp v2.3.21\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
